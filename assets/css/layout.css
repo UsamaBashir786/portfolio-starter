@@ -1,0 +1,91 @@
+/* ===================================
+   LAYOUT.CSS - Main Page Layout
+   =================================== */
+
+/* ------------------ Container ------------------ */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: var(--space-md);
+}
+
+/* ------------------ Header & Footer ------------------ */
+header, footer {
+    padding: var(--space-md) 0;
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+}
+
+/* ------------------ Main ------------------ */
+main {
+    padding: var(--space-lg) 0;
+}
+
+
+/* ------------------ Nav ------------------ */
+header h1{
+    margin-bottom: 0px !important;
+}
+
+/* ------------------ Sections ------------------ */
+section {
+    margin-bottom: var(--space-lg);
+}
+
+/* ------------------ Grid System ------------------ */
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -var(--space-sm);
+}
+
+.col {
+    flex: 1;
+    padding: 0 var(--space-sm);
+}
+
+.col-1 { flex: 0 0 8.33%; }
+.col-2 { flex: 0 0 16.66%; }
+.col-3 { flex: 0 0 25%; }
+.col-4 { flex: 0 0 33.33%; }
+.col-5 { flex: 0 0 41.66%; }
+.col-6 { flex: 0 0 50%; }
+.col-7 { flex: 0 0 58.33%; }
+.col-8 { flex: 0 0 66.66%; }
+.col-9 { flex: 0 0 75%; }
+.col-10 { flex: 0 0 83.33%; }
+.col-11 { flex: 0 0 91.66%; }
+.col-12 { flex: 0 0 100%; }
+
+/* ------------------ Section Titles ------------------ */
+.section-title {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: var(--space-md);
+    text-align: center;
+}
+
+/* ------------------ Hero Section ------------------ */
+.hero-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: var(--space-lg) 0;
+    background-color: var(--secondary-color);
+    color: white;
+}
+
+/* ------------------ Responsive ------------------ */
+@media (max-width: 768px) {
+    .row {
+        flex-direction: column;
+    }
+    .col {
+        flex: 0 0 100%;
+        margin-bottom: var(--space-md);
+    }
+}
